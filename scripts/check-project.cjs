@@ -1,0 +1,17 @@
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const pkg = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+const config = JSON.parse(fs.readFileSync(path.join(root, 'src-tauri/tauri.conf.json'), 'utf8'));
+const version = fs.readFileSync(path.join(root, 'verapk.txt'), 'utf8').trim();
+const cargo = fs.readFileSync(path.join(root, 'src-tauri/Cargo.toml'), 'utf8');
+assert.equal(pkg.version, version, 'npm version differs from verapk.txt');
+assert.equal(config.version, version, 'Tauri version differs from verapk.txt');
+assert.match(cargo, new RegExp('^version = "' + version.replaceAll('.', '\\.') + '"$', 'm'));
+const [major, minor, patch] = version.split('.').map(Number);
+assert.equal(config.bundle.android.versionCode, major * 1e6 + minor * 1e3 + patch);
+assert.equal(config.identifier, 'vn.stacloud.portal');
+assert.deepEqual(config.app.security.capabilities, [], 'Remote app must not expose native IPC');
+assert.deepEqual(config.app.windows, [], 'The Rust builder owns the guarded Portal window');
+console.log('Portal project configuration verified: ' + version);

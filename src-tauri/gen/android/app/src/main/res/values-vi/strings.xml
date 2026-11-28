@@ -1,0 +1,9 @@
+<resources>
+    <string name="connection_error">Không thể kết nối Portal STA Cloud. Bạn hãy kiểm tra mạng và thử lại.</string>
+    <string name="certificate_error">Không thể xác minh kết nối bảo mật. Vui lòng thử lại sau.</string>
+    <string name="retry">Thử lại</string>
+    <string name="open_browser">Mở bằng trình duyệt</string>
+    <string name="no_external_app">Không có ứng dụng phù hợp để mở liên kết.</string>
+    <string name="download_started">Đang tải vào thư mục Downloads.</string>
+    <string name="download_unavailable">Không thể tải file này. Vui lòng thử bằng trình duyệt.</string>
+</resources>

@@ -1,0 +1,4778 @@
+{
+  "scope": "Locked Cargo dependencies (all targets/features including build/test), installed npm dependencies, resolved Android runtime. Tools downloaded for development are not redistributed as part of the application.",
+  "standards": {
+    "0BSD": "licenses/texts/e3f18c71e10d673590eb9856c1d79dd3b4b0d65404efb5e8584dbede7edd608b.txt",
+    "Apache-2.0": "licenses/texts/074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff.txt",
+    "BSD-3-Clause": "licenses/texts/5a93d5831e1297ab10fe643e1a631e83be392896da14ee2951285a79012df69d.txt",
+    "CC0-1.0": "licenses/texts/a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499.txt",
+    "MIT": "licenses/texts/b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5.txt",
+    "MIT-0": "licenses/texts/59746d6285ffa44bfc7ecada352aa5d6a20dc8eab418a60ce091cc739012c135.txt",
+    "MPL-2.0": "licenses/texts/66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172.txt",
+    "Unicode-3.0": "licenses/texts/f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1.txt",
+    "Unlicense": "licenses/texts/0bdebfeda07d45dada625ae1317c6f833186e798b171d0db640bcf32e92a8240.txt",
+    "Zlib": "licenses/texts/bfb1112d49db5b1daecdfef24bd7e2f3ea0bafb33aa67aa0ab51e2bf8407c03d.txt"
+  },
+  "components": [
+    {
+      "ecosystem": "Cargo",
+      "name": "adler2",
+      "version": "2.0.1",
+      "license": "0BSD OR MIT OR Apache-2.0",
+      "authors": [
+        "Jonas Schievink <jonasschievink@gmail.com>",
+        "oyvindln <oyvindln@users.noreply.github.com>"
+      ],
+      "repository": "https://github.com/oyvindln/adler2",
+      "source": "https://crates.io/api/v1/crates/adler2/2.0.1/download",
+      "texts": [
+        "licenses/texts/861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17.txt",
+        "licenses/texts/56a24963c5251611729d1b6cdd6510dd409e7a7a4ddb1955cd319c3a50678b31.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "aho-corasick",
+      "version": "1.1.5",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/aho-corasick",
+      "source": "https://crates.io/api/v1/crates/aho-corasick/1.1.5/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "alloc-no-stdlib",
+      "version": "3.0.0",
+      "license": "BSD-3-Clause",
+      "authors": [
+        "Daniel Reiter Horn <danielrh@dropbox.com>"
+      ],
+      "repository": "https://github.com/dropbox/rust-alloc-no-stdlib",
+      "source": "https://crates.io/api/v1/crates/alloc-no-stdlib/3.0.0/download",
+      "texts": [
+        "licenses/texts/c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "alloc-stdlib",
+      "version": "0.3.0",
+      "license": "BSD-3-Clause",
+      "authors": [
+        "Daniel Reiter Horn <danielrh@dropbox.com>"
+      ],
+      "repository": "https://github.com/dropbox/rust-alloc-no-stdlib",
+      "source": "https://crates.io/api/v1/crates/alloc-stdlib/0.3.0/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "android_system_properties",
+      "version": "0.1.6",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Nicolas Silva <nical@fastmail.com>"
+      ],
+      "repository": "https://github.com/nical/android_system_properties",
+      "source": "https://crates.io/api/v1/crates/android_system_properties/0.1.6/download",
+      "texts": [
+        "licenses/texts/216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06.txt",
+        "licenses/texts/80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "anyhow",
+      "version": "1.0.105",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/anyhow",
+      "source": "https://crates.io/api/v1/crates/anyhow/1.0.105/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "atomic-waker",
+      "version": "1.1.2",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Stjepan Glavina <stjepang@gmail.com>",
+        "Contributors to futures-rs"
+      ],
+      "repository": "https://github.com/smol-rs/atomic-waker",
+      "source": "https://crates.io/api/v1/crates/atomic-waker/1.1.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt",
+        "licenses/texts/6226d0632e2e1a80c23597e964da9812ae193c535fe058154afb034e94167aa5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "autocfg",
+      "version": "1.5.1",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Josh Stone <cuviper@gmail.com>"
+      ],
+      "repository": "https://github.com/cuviper/autocfg",
+      "source": "https://crates.io/api/v1/crates/autocfg/1.5.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/27995d58ad5c1145c1a8cd86244ce844886958a35eb2b78c6b772748669999ac.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "base64",
+      "version": "0.23.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Marshall Pierce <marshall@mpierce.org>"
+      ],
+      "repository": "https://github.com/marshallpierce/rust-base64",
+      "source": "https://crates.io/api/v1/crates/base64/0.23.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ab499c75a0f0da8e0fe83bf9ba3a27e5c39705310f07107c6c66b69958d2401c.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "bit-set",
+      "version": "0.11.1",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Alexis Beingessner <a.beingessner@gmail.com>"
+      ],
+      "repository": "https://github.com/contain-rs/bit-vec",
+      "source": "https://crates.io/api/v1/crates/bit-set/0.11.1/download",
+      "texts": [
+        "licenses/texts/af975c9737b3bdcdcf7ec3512b3dc936f91cc58a3c9152a8e4b0803f667df6b9.txt",
+        "licenses/texts/f51ac2c59a222f7476ce507ca879960e2b64ea64bb2786eefdbeb7b0b538d1b7.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "bit-vec",
+      "version": "0.10.2",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Alexis Beingessner <a.beingessner@gmail.com>"
+      ],
+      "repository": "https://github.com/contain-rs/bit-vec",
+      "source": "https://crates.io/api/v1/crates/bit-vec/0.10.2/download",
+      "texts": [
+        "licenses/texts/af975c9737b3bdcdcf7ec3512b3dc936f91cc58a3c9152a8e4b0803f667df6b9.txt",
+        "licenses/texts/f51ac2c59a222f7476ce507ca879960e2b64ea64bb2786eefdbeb7b0b538d1b7.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "bitflags",
+      "version": "2.13.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "repository": "https://github.com/bitflags/bitflags",
+      "source": "https://crates.io/api/v1/crates/bitflags/2.13.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "block-buffer",
+      "version": "0.12.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/utils",
+      "source": "https://crates.io/api/v1/crates/block-buffer/0.12.1/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/98181e7249d0c01737645ec982499ce99a0f07eb8f7d625b8840d799d10dbc01.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "brotli-decompressor",
+      "version": "6.4.0",
+      "license": "BSD-3-Clause/MIT",
+      "authors": [
+        "Daniel Reiter Horn <danielrh@dropbox.com>",
+        "The Brotli Authors"
+      ],
+      "repository": "https://github.com/dropbox/rust-brotli-decompressor",
+      "source": "https://crates.io/api/v1/crates/brotli-decompressor/6.4.0/download",
+      "texts": [
+        "licenses/texts/c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "brotli",
+      "version": "9.1.3",
+      "license": "BSD-3-Clause AND MIT",
+      "authors": [
+        "Daniel Reiter Horn <danielrh@dropbox.com>",
+        "The Brotli Authors"
+      ],
+      "repository": "https://github.com/dropbox/rust-brotli",
+      "source": "https://crates.io/api/v1/crates/brotli/9.1.3/download",
+      "texts": [
+        "licenses/texts/c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae.txt",
+        "licenses/texts/3d180008e36922a4e8daec11c34c7af264fed5962d07924aea928c38e8663c94.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "bs58",
+      "version": "0.5.1",
+      "license": "MIT/Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/Nullus157/bs58-rs",
+      "source": "https://crates.io/api/v1/crates/bs58/0.5.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/42d3bf7e7d4d49d72c0555d14ed99c3ee7ce9ce3cbffbc38bbafe8c103f50969.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "byteorder",
+      "version": "1.5.0",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/byteorder",
+      "source": "https://crates.io/api/v1/crates/byteorder/1.5.0/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "bytes",
+      "version": "1.12.2",
+      "license": "MIT",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>",
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/tokio-rs/bytes",
+      "source": "https://crates.io/api/v1/crates/bytes/1.12.2/download",
+      "texts": [
+        "licenses/texts/45f522cacecb1023856e46df79ca625dfc550c94910078bd8aec6e02880b3d42.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "camino",
+      "version": "1.2.6",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Without Boats <saoirse@without.boats>",
+        "Ashley Williams <ashley666ashley@gmail.com>",
+        "Steve Klabnik <steve@steveklabnik.com>",
+        "Rain <rain@sunshowers.io>"
+      ],
+      "repository": "https://github.com/camino-rs/camino",
+      "source": "https://crates.io/api/v1/crates/camino/1.2.6/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cargo_metadata",
+      "version": "0.23.1",
+      "license": "MIT",
+      "authors": [
+        "Oliver Schneider <git-spam-no-reply9815368754983@oli-obk.de>"
+      ],
+      "repository": "https://github.com/oli-obk/cargo_metadata",
+      "source": "https://crates.io/api/v1/crates/cargo_metadata/0.23.1/download",
+      "texts": [
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cargo_toml",
+      "version": "1.0.1",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Kornel <kornel@geekhood.net>"
+      ],
+      "repository": "https://gitlab.com/lib.rs/cargo_toml",
+      "source": "https://crates.io/api/v1/crates/cargo_toml/1.0.1/download",
+      "texts": [
+        "licenses/texts/6742bd3e9c2035522b00ddd9a7c76f09e7ed89491a6750d56db2c062d9251b65.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cargo-platform",
+      "version": "0.3.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/cargo",
+      "source": "https://crates.io/api/v1/crates/cargo-platform/0.3.3/download",
+      "texts": [
+        "licenses/texts/56a24963c5251611729d1b6cdd6510dd409e7a7a4ddb1955cd319c3a50678b31.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cc",
+      "version": "1.12.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "source": "https://crates.io/api/v1/crates/cc/1.12.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cesu8",
+      "version": "1.1.0",
+      "license": "Apache-2.0/MIT",
+      "authors": [
+        "Eric Kidd <git@randomhacks.net>"
+      ],
+      "repository": "https://github.com/emk/cesu8-rs",
+      "source": "https://crates.io/api/v1/crates/cesu8/1.1.0/download",
+      "texts": [
+        "licenses/texts/5ca77347e58205d3b543c04a9c5bdd11d20a9f3108a7b246640edffa999b5f35.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cfb",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Matthew D. Steele <mdsteele@alum.mit.edu>"
+      ],
+      "repository": "https://github.com/mdsteele/rust-cfb",
+      "source": "https://crates.io/api/v1/crates/cfb/0.14.0/download",
+      "texts": [
+        "licenses/texts/ebaac853b53fec0ed475796f533ce676912a4df9ad9d8a621fa76d5060591e10.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cfg-if",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "repository": "https://github.com/rust-lang/cfg-if",
+      "source": "https://crates.io/api/v1/crates/cfg-if/1.0.5/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "chrono",
+      "version": "0.4.45",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/chronotope/chrono",
+      "source": "https://crates.io/api/v1/crates/chrono/0.4.45/download",
+      "texts": [
+        "licenses/texts/2200505ceae34bd9ff69176a068316956062b8827fe6b5bdb2746362ef638122.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "combine",
+      "version": "4.6.9",
+      "license": "MIT",
+      "authors": [
+        "Markus Westerlind <marwes91@gmail.com>"
+      ],
+      "repository": "https://github.com/Marwes/combine",
+      "source": "https://crates.io/api/v1/crates/combine/4.6.9/download",
+      "texts": [
+        "licenses/texts/09f1f9643769494262b9cacec3852201242b9c819f7d5316c7530be1c9855f75.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "const-oid",
+      "version": "0.10.3",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/formats",
+      "source": "https://crates.io/api/v1/crates/const-oid/0.10.3/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cookie",
+      "version": "0.18.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Sergio Benitez <sb@sergio.bz>",
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "repository": "https://github.com/SergioBenitez/cookie-rs",
+      "source": "https://crates.io/api/v1/crates/cookie/0.18.3/download",
+      "texts": [
+        "licenses/texts/9b1e51075f2956340762ed728426614237690b5b2895cbead9ecd5dc94c4e5af.txt",
+        "licenses/texts/f28420c1906af38be726cd7842798f0194b27c41d6051c0d1e9ee348b8a4a0ea.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cpufeatures",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/utils",
+      "source": "https://crates.io/api/v1/crates/cpufeatures/0.3.1/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "crc32fast",
+      "version": "1.5.6",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Sam Rijs <srijs@airpost.net>",
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "repository": "https://github.com/srijs/rust-crc32fast",
+      "source": "https://crates.io/api/v1/crates/crc32fast/1.5.6/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/61d383b05b87d78f94d2937e2580cce47226d17823c0430fbcad09596537efcf.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "crossbeam-channel",
+      "version": "0.5.17",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "source": "https://crates.io/api/v1/crates/crossbeam-channel/0.5.17/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab.txt",
+        "licenses/texts/b16db96b93b1d7cf7bea533f572091ec6bca3234fbe0a83038be772ff391a44c.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "crossbeam-utils",
+      "version": "0.8.23",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/crossbeam-rs/crossbeam",
+      "source": "https://crates.io/api/v1/crates/crossbeam-utils/0.8.23/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "crypto-common",
+      "version": "0.2.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/traits",
+      "source": "https://crates.io/api/v1/crates/crypto-common/0.2.2/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/d2e7ec5355c96eeade56b09187ceb48a6a30299da3ce7531a66d3d11405ab963.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cssparser-macros",
+      "version": "0.7.1",
+      "license": "MPL-2.0",
+      "authors": [
+        "Simon Sapin <simon.sapin@exyr.org>"
+      ],
+      "repository": "https://github.com/servo/rust-cssparser",
+      "source": "https://crates.io/api/v1/crates/cssparser-macros/0.7.1/download",
+      "texts": [
+        "licenses/texts/fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "cssparser",
+      "version": "0.38.0",
+      "license": "MPL-2.0",
+      "authors": [
+        "Simon Sapin <simon.sapin@exyr.org>"
+      ],
+      "repository": "https://github.com/servo/rust-cssparser",
+      "source": "https://crates.io/api/v1/crates/cssparser/0.38.0/download",
+      "texts": [
+        "licenses/texts/fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ctor",
+      "version": "1.0.14",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Matt Mastracci <matthew@mastracci.com>"
+      ],
+      "repository": "https://github.com/mmastrac/linktime",
+      "source": "https://crates.io/api/v1/crates/ctor/1.0.14/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/fd80a26fbb3f644af1fa994134446702932968519797227e07a1368dea80f0bc.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "darling_core",
+      "version": "0.24.1",
+      "license": "MIT",
+      "authors": [
+        "Ted Driggs <ted.driggs@outlook.com>"
+      ],
+      "repository": "https://github.com/TedDriggs/darling",
+      "source": "https://crates.io/api/v1/crates/darling_core/0.24.1/download",
+      "texts": [
+        "licenses/texts/8ea93490d74a5a1b1af3ff71d786271b3f1e5f0bea79ac16e02ec533cef040d6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "darling_macro",
+      "version": "0.24.1",
+      "license": "MIT",
+      "authors": [
+        "Ted Driggs <ted.driggs@outlook.com>"
+      ],
+      "repository": "https://github.com/TedDriggs/darling",
+      "source": "https://crates.io/api/v1/crates/darling_macro/0.24.1/download",
+      "texts": [
+        "licenses/texts/8ea93490d74a5a1b1af3ff71d786271b3f1e5f0bea79ac16e02ec533cef040d6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "darling",
+      "version": "0.24.1",
+      "license": "MIT",
+      "authors": [
+        "Ted Driggs <ted.driggs@outlook.com>"
+      ],
+      "repository": "https://github.com/TedDriggs/darling",
+      "source": "https://crates.io/api/v1/crates/darling/0.24.1/download",
+      "texts": [
+        "licenses/texts/8ea93490d74a5a1b1af3ff71d786271b3f1e5f0bea79ac16e02ec533cef040d6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "deranged",
+      "version": "0.5.9",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jacob Pratt <jacob@jhpratt.dev>"
+      ],
+      "repository": "https://github.com/jhpratt/deranged",
+      "source": "https://crates.io/api/v1/crates/deranged/0.5.9/download",
+      "texts": [
+        "licenses/texts/8502aec5e5641474918f26b09b6a31981ea16bfbc3bdaecc88f33cb661bef58d.txt",
+        "licenses/texts/231c837c45eb53f108fb48929e488965bc4fcc14e9ea21d35f50e6b99d98685b.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "derive_more-impl",
+      "version": "2.1.1",
+      "license": "MIT",
+      "authors": [
+        "Jelte Fennema <github-tech@jeltef.nl>"
+      ],
+      "repository": "https://github.com/JelteF/derive_more",
+      "source": "https://crates.io/api/v1/crates/derive_more-impl/2.1.1/download",
+      "texts": [
+        "licenses/texts/8a35369f3ca263b3c62fbb5032947e53b6bfebc6c8a4d1bb982de1c069f6fba5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "derive_more",
+      "version": "2.1.1",
+      "license": "MIT",
+      "authors": [
+        "Jelte Fennema <github-tech@jeltef.nl>"
+      ],
+      "repository": "https://github.com/JelteF/derive_more",
+      "source": "https://crates.io/api/v1/crates/derive_more/2.1.1/download",
+      "texts": [
+        "licenses/texts/8a35369f3ca263b3c62fbb5032947e53b6bfebc6c8a4d1bb982de1c069f6fba5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "digest",
+      "version": "0.11.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/traits",
+      "source": "https://crates.io/api/v1/crates/digest/0.11.3/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/af59cea35d7f5e2777a713b8d155d65efa2c339eb43f3c14e868c6ac8506edad.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dirs-sys",
+      "version": "0.5.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Simon Ochsenreither <simon@ochsenreither.de>"
+      ],
+      "repository": "https://github.com/dirs-dev/dirs-sys-rs",
+      "source": "https://crates.io/api/v1/crates/dirs-sys/0.5.0/download",
+      "texts": [
+        "licenses/texts/2efd6a447c8c5d5f27b34282a9b2bfa999b2c56b450cb25e336553da6eb0d1cd.txt",
+        "licenses/texts/6a2e0ade09a7d5f816f11566fee2b151b32235a7fad52b41d49cce96f833c1a9.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dirs",
+      "version": "7.0.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Simon Ochsenreither <simon@ochsenreither.de>"
+      ],
+      "repository": "https://codeberg.org/dirs/dirs-rs",
+      "source": "https://crates.io/api/v1/crates/dirs/7.0.0/download",
+      "texts": [
+        "licenses/texts/2efd6a447c8c5d5f27b34282a9b2bfa999b2c56b450cb25e336553da6eb0d1cd.txt",
+        "licenses/texts/6a2e0ade09a7d5f816f11566fee2b151b32235a7fad52b41d49cce96f833c1a9.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "displaydoc",
+      "version": "0.2.7",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jane Lusby <jlusby@yaah.dev>"
+      ],
+      "repository": "https://github.com/yaahc/displaydoc",
+      "source": "https://crates.io/api/v1/crates/displaydoc/0.2.7/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dom_query",
+      "version": "0.30.0",
+      "license": "MIT",
+      "authors": [
+        "niklak <morgenpurple@gmail.com>",
+        "importcjj <importcjj@gmail.com>"
+      ],
+      "repository": "https://github.com/niklak/dom_query",
+      "source": "https://crates.io/api/v1/crates/dom_query/0.30.0/download",
+      "texts": [
+        "licenses/texts/9766e5d58cae9d457057c7cdb2cde8bf357624329c1e5cc50ca9210149b77aed.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dpi",
+      "version": "0.1.2",
+      "license": "Apache-2.0 AND MIT",
+      "authors": [],
+      "repository": "https://github.com/rust-windowing/winit",
+      "source": "https://crates.io/api/v1/crates/dpi/0.1.2/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/9eff396a99bafd208e7126602420d6864f6066c08b84485a5b032320a9c01997.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dtoa-short",
+      "version": "0.3.5",
+      "license": "MPL-2.0",
+      "authors": [
+        "Xidorn Quan <me@upsuper.org>"
+      ],
+      "repository": "https://github.com/upsuper/dtoa-short",
+      "source": "https://crates.io/api/v1/crates/dtoa-short/0.3.5/download",
+      "texts": [
+        "licenses/texts/1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dtoa",
+      "version": "1.0.11",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/dtoa",
+      "source": "https://crates.io/api/v1/crates/dtoa/1.0.11/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dunce",
+      "version": "1.0.5",
+      "license": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+      "authors": [
+        "Kornel <kornel@geekhood.net>"
+      ],
+      "repository": "https://gitlab.com/kornelski/dunce",
+      "source": "https://crates.io/api/v1/crates/dunce/1.0.5/download",
+      "texts": [
+        "licenses/texts/a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "dyn-clone",
+      "version": "1.0.20",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/dyn-clone",
+      "source": "https://crates.io/api/v1/crates/dyn-clone/1.0.20/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "embed-resource",
+      "version": "3.0.12",
+      "license": "MIT",
+      "authors": [
+        "наб <nabijaczleweli@nabijaczleweli.xyz>",
+        "Cat Plus Plus <piotrlegnica@piotrl.pl>",
+        "Liigo <liigo@qq.com>",
+        "azyobuzin <azyobuzin@users.sourceforge.jp>",
+        "Peter Atashian <retep998@gmail.com>",
+        "pravic <ehysta@gmail.com>",
+        "Gabriel Majeri <gabriel.majeri6@gmail.com>",
+        "SonnyX",
+        "Johan Andersson <repi@repi.se>",
+        "Jordan Poles <jpdev.noreply@gmail.com>",
+        "MSxDOS <melcodos@gmail.com>",
+        "Jim McGrath <jimmc2@gmail.com>",
+        "roblabla <unfiltered@roblab.la>",
+        "Jasper Bekkers <jasper@traverseresearch.nl>",
+        "Richard Markiewicz <rmarkiewicz@devolutions.net>",
+        "Emerson de Freitas Barcelos <emersonfxbx@gmail.com>",
+        "Li Keqing <me@kaze.ai>",
+        "Alexis Bourget <alexis.bourget@gmail.com>",
+        "Michael Farrell <micolous+git@gmail.com>",
+        "Jacob Okamoto <oko@oko.io>",
+        "Marijn Suijten <marijn@traverseresearch.nl>",
+        "Lucas Nogueira <lucas@tauri.app>",
+        "CharlesChen0823 <yongchen0823@gmail.com>",
+        "Daniel Schaefer <dhs@frame.work>",
+        "Rene Leonhardt",
+        "ssrlive",
+        "Kan-Ru Chen <kanru@kanru.info>",
+        "Tony <legendmastertony@gmail.com>",
+        "Berrysoft <Strawberry_Str@hotmail.com>",
+        "Marcus Ahlberg <marcus.ahlberg@kvaser.com>",
+        "Thomas Eizinger <thomas@eizinger.io>"
+      ],
+      "repository": "https://github.com/nabijaczleweli/rust-embed-resource",
+      "source": "https://crates.io/api/v1/crates/embed-resource/3.0.12/download",
+      "texts": [
+        "licenses/texts/1abdbbd4e3f95e56c79d4a8af190254c23ddb14db34aadadfafef9c3af041113.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "equivalent",
+      "version": "1.0.3",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "https://github.com/indexmap-rs/equivalent",
+      "source": "https://crates.io/api/v1/crates/equivalent/1.0.3/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "erased-serde",
+      "version": "0.4.11",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/erased-serde",
+      "source": "https://crates.io/api/v1/crates/erased-serde/0.4.11/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "fastrand",
+      "version": "2.5.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Stjepan Glavina <stjepang@gmail.com>"
+      ],
+      "repository": "https://github.com/smol-rs/fastrand",
+      "source": "https://crates.io/api/v1/crates/fastrand/2.5.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "fdeflate",
+      "version": "0.3.7",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The image-rs Developers"
+      ],
+      "repository": "https://github.com/image-rs/fdeflate",
+      "source": "https://crates.io/api/v1/crates/fdeflate/0.3.7/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/c77a4cf9da729987d0fe7ccd811e3bd27393914ddf3d23467c18cc22954513b3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "find-msvc-tools",
+      "version": "0.1.16",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "source": "https://crates.io/api/v1/crates/find-msvc-tools/0.1.16/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "flate2",
+      "version": "1.1.11",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>",
+        "Josh Triplett <josh@joshtriplett.org>"
+      ],
+      "repository": "https://github.com/rust-lang/flate2-rs",
+      "source": "https://crates.io/api/v1/crates/flate2/1.1.11/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/025436edff4cfcdde17a5811fdea78892d8482efd1abdec5a17872d07a4f2112.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "fnv",
+      "version": "1.0.7",
+      "license": "Apache-2.0 / MIT",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "repository": "https://github.com/servo/rust-fnv",
+      "source": "https://crates.io/api/v1/crates/fnv/1.0.7/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/65fdb6c76cd61612070c066eec9ecdb30ee74fb27859d0d9af58b9f499fd0c3e.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "foldhash",
+      "version": "0.2.0",
+      "license": "Zlib",
+      "authors": [
+        "Orson Peters <orsonpeters@gmail.com>"
+      ],
+      "repository": "https://github.com/orlp/foldhash",
+      "source": "https://crates.io/api/v1/crates/foldhash/0.2.0/download",
+      "texts": [
+        "licenses/texts/1d4c38d56650edc2c673cadbec74bec14db1fe8f2f10f4e3477dcbb49563be40.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "form_urlencoded",
+      "version": "1.2.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The rust-url developers"
+      ],
+      "repository": "https://github.com/servo/rust-url",
+      "source": "https://crates.io/api/v1/crates/form_urlencoded/1.2.3/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/20c7855c364d57ea4c97889a5e8d98470a9952dade37bd9248b9a54431670e5e.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-channel",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-channel/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-core",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-core/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-io",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-io/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-macro",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-macro/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-sink",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-sink/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-task",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-task/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "futures-util",
+      "version": "0.3.34",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/futures-rs",
+      "source": "https://crates.io/api/v1/crates/futures-util/0.3.34/download",
+      "texts": [
+        "licenses/texts/8337133fbd3cd6b5de6ca9fd048a242a01045f3257add148a03c29f91e51e2b2.txt",
+        "licenses/texts/6652c868f35dfe5e8ef636810a4e576b9d663f3a17fb0f5613ad73583e1b88fd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "getrandom",
+      "version": "0.3.4",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rand Project Developers"
+      ],
+      "repository": "https://github.com/rust-random/getrandom",
+      "source": "https://crates.io/api/v1/crates/getrandom/0.3.4/download",
+      "texts": [
+        "licenses/texts/228e99750197fe32f2fe3075e772116b46edbc308b7473f8c30e8b26a4c0a1a4.txt",
+        "licenses/texts/29e9fe5074bd27e0e5d5d110394fbbcd841baee2651a3c4b4560a632702cede4.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "getrandom",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rand Project Developers"
+      ],
+      "repository": "https://github.com/rust-random/getrandom",
+      "source": "https://crates.io/api/v1/crates/getrandom/0.4.3/download",
+      "texts": [
+        "licenses/texts/228e99750197fe32f2fe3075e772116b46edbc308b7473f8c30e8b26a4c0a1a4.txt",
+        "licenses/texts/523a42c25d245dde9c015f882cec7f4555aad883382a6cf19b4b7d9b2cd5419b.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "glob",
+      "version": "0.3.4",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "repository": "https://github.com/rust-lang/glob",
+      "source": "https://crates.io/api/v1/crates/glob/0.3.4/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "hashbrown",
+      "version": "0.12.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Amanieu d'Antras <amanieu@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-lang/hashbrown",
+      "source": "https://crates.io/api/v1/crates/hashbrown/0.12.3/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "hashbrown",
+      "version": "0.17.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/hashbrown",
+      "source": "https://crates.io/api/v1/crates/hashbrown/0.17.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "heck",
+      "version": "0.5.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/withoutboats/heck",
+      "source": "https://crates.io/api/v1/crates/heck/0.5.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "hex",
+      "version": "0.4.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "KokaKiwi <kokakiwi@kokakiwi.net>"
+      ],
+      "repository": "https://github.com/KokaKiwi/rust-hex",
+      "source": "https://crates.io/api/v1/crates/hex/0.4.3/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/f7bdb3426d045cd50efd4953026e3eb5a83d0199f458a075602611b9344da5b9.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "html5ever",
+      "version": "0.40.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The html5ever Project Developers"
+      ],
+      "repository": "https://github.com/servo/html5ever",
+      "source": "https://crates.io/api/v1/crates/html5ever/0.40.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/86dd7f026f916daf7511e39951ad8ea8cf55a8db67ae64060dacf829761c18f3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "http-body-util",
+      "version": "0.1.5",
+      "license": "MIT",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>",
+        "Lucio Franco <luciofranco14@gmail.com>",
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/hyperium/http-body",
+      "source": "https://crates.io/api/v1/crates/http-body-util/0.1.5/download",
+      "texts": [
+        "licenses/texts/248378d0a3383c173fb925f17141b88e71580b3ba17ddc6ac3d2a344683232ab.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "http-body",
+      "version": "1.1.0",
+      "license": "MIT",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>",
+        "Lucio Franco <luciofranco14@gmail.com>",
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/hyperium/http-body",
+      "source": "https://crates.io/api/v1/crates/http-body/1.1.0/download",
+      "texts": [
+        "licenses/texts/248378d0a3383c173fb925f17141b88e71580b3ba17ddc6ac3d2a344683232ab.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "http",
+      "version": "1.5.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>",
+        "Carl Lerche <me@carllerche.com>",
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/hyperium/http",
+      "source": "https://crates.io/api/v1/crates/http/1.5.0/download",
+      "texts": [
+        "licenses/texts/336977372a4072c666d23fe62a915db7fea41c94130fb5ec9766d634269ae2a2.txt",
+        "licenses/texts/dc91f8200e4b2a1f9261035d4c18c33c246911a6c0f7b543d75347e61b249cff.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "httparse",
+      "version": "1.10.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/seanmonstar/httparse",
+      "source": "https://crates.io/api/v1/crates/httparse/1.10.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/1626f2c950cee975b5809748e288468141d09aa420314c7c9b35e6e62b772b2d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "hybrid-array",
+      "version": "0.4.15",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/hybrid-array",
+      "source": "https://crates.io/api/v1/crates/hybrid-array/0.4.15/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/70c9d40f1f9545c3f133b8a67206e89da850f6468eed072281bb3701514114a9.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "hyper-util",
+      "version": "0.1.21",
+      "license": "MIT",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/hyperium/hyper-util",
+      "source": "https://crates.io/api/v1/crates/hyper-util/0.1.21/download",
+      "texts": [
+        "licenses/texts/9e0a97848ea543aef745c98e84fde696a9a3e0735538f6daefdd3cb1942effc1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "hyper",
+      "version": "1.13.0",
+      "license": "MIT",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/hyperium/hyper",
+      "source": "https://crates.io/api/v1/crates/hyper/1.13.0/download",
+      "texts": [
+        "licenses/texts/2d01890414494742ba4a509fcec8efa40f6d8be22cbd72be7cff08d6fda4ec89.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "iana-time-zone",
+      "version": "0.1.65",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Andrew Straw <strawman@astraw.com>",
+        "René Kijewski <rene.kijewski@fu-berlin.de>",
+        "Ryan Lopopolo <rjl@hyperbo.la>"
+      ],
+      "repository": "https://github.com/strawlab/iana-time-zone",
+      "source": "https://crates.io/api/v1/crates/iana-time-zone/0.1.65/download",
+      "texts": [
+        "licenses/texts/fd45b9dd6fed3821301722bd169967a9a0c9f2e8c5a6961e5bb67989d6b17bb5.txt",
+        "licenses/texts/da28ccc6b158fc2d8cccc74e99794b1cff1d29bd7bbeb019442fcf0c04c6cad9.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ico",
+      "version": "0.6.0",
+      "license": "MIT",
+      "authors": [
+        "Matthew D. Steele <mdsteele@alum.mit.edu>"
+      ],
+      "repository": "https://github.com/mdsteele/rust-ico",
+      "source": "https://crates.io/api/v1/crates/ico/0.6.0/download",
+      "texts": [
+        "licenses/texts/41ca90213441b294e7517d5858f0cc85bc12e19ec044001b45bc213de461d33b.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_collections",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_collections/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_locale_core",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_locale_core/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_normalizer_data",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_normalizer_data/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_normalizer",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_normalizer/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_properties_data",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_properties_data/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_properties",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_properties/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "icu_provider",
+      "version": "2.4.0",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/icu_provider/2.4.0/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ident_case",
+      "version": "1.0.1",
+      "license": "MIT/Apache-2.0",
+      "authors": [
+        "Ted Driggs <ted.driggs@outlook.com>"
+      ],
+      "repository": "https://github.com/TedDriggs/ident_case",
+      "source": "https://crates.io/api/v1/crates/ident_case/1.0.1/download",
+      "texts": [
+        "licenses/texts/508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "idna_adapter",
+      "version": "1.2.2",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "The rust-url developers"
+      ],
+      "repository": "https://github.com/hsivonen/idna_adapter",
+      "source": "https://crates.io/api/v1/crates/idna_adapter/1.2.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/8b43ce8accd61e9d370b5ca9e9c4f953279b5c239926c62315b40e24df51b726.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "idna",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The rust-url developers"
+      ],
+      "repository": "https://github.com/servo/rust-url/",
+      "source": "https://crates.io/api/v1/crates/idna/1.1.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "indexmap",
+      "version": "1.9.3",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "https://github.com/bluss/indexmap",
+      "source": "https://crates.io/api/v1/crates/indexmap/1.9.3/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "indexmap",
+      "version": "2.14.2",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "https://github.com/indexmap-rs/indexmap",
+      "source": "https://crates.io/api/v1/crates/indexmap/2.14.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "infer",
+      "version": "0.22.0",
+      "license": "MIT",
+      "authors": [
+        "Bojan <dbojan@gmail.com>"
+      ],
+      "repository": "https://github.com/bojand/infer",
+      "source": "https://crates.io/api/v1/crates/infer/0.22.0/download",
+      "texts": [
+        "licenses/texts/270b0d81891aa44c7e8726cf9432dade9556a01c848bacd2f3ef839c9c1a1859.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ipnet",
+      "version": "2.12.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Kris Price <kris@krisprice.nz>"
+      ],
+      "repository": "https://github.com/krisprice/ipnet",
+      "source": "https://crates.io/api/v1/crates/ipnet/2.12.2/download",
+      "texts": [
+        "licenses/texts/6366ebae0a4c6d4a2d5f230c72ac776b34a1c638223e8a0b6ff34ee31b338f80.txt",
+        "licenses/texts/47dc9ff29128ddfb4d6a0435383c9f89120bc374dbcc1dd00b933a0b28aa7865.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "is-docker",
+      "version": "0.2.0",
+      "license": "MIT",
+      "authors": [
+        "Sean Larkin <TheLarkInn@users.noreply.github.com>"
+      ],
+      "repository": "https://github.com/TheLarkInn/is-docker",
+      "source": "https://crates.io/api/v1/crates/is-docker/0.2.0/download",
+      "texts": [
+        "licenses/texts/7377e48a67377f0baa9ccee6425e125eb7b96d5b8e706f4c99479ca4ffa21b77.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "is-wsl",
+      "version": "0.4.0",
+      "license": "MIT",
+      "authors": [
+        "Sean Larkin <TheLarkInn@users.noreply.github.com>"
+      ],
+      "repository": "https://github.com/TheLarkInn/is-wsl",
+      "source": "https://crates.io/api/v1/crates/is-wsl/0.4.0/download",
+      "texts": [
+        "licenses/texts/7377e48a67377f0baa9ccee6425e125eb7b96d5b8e706f4c99479ca4ffa21b77.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "itoa",
+      "version": "1.0.19",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/itoa",
+      "source": "https://crates.io/api/v1/crates/itoa/1.0.19/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jiff-core",
+      "version": "0.1.8",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/jiff",
+      "source": "https://crates.io/api/v1/crates/jiff-core/0.1.8/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jiff-core",
+      "version": "1.0.2",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/jiff",
+      "source": "https://crates.io/api/v1/crates/jiff-core/1.0.2/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jiff",
+      "version": "0.2.46",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/jiff",
+      "source": "https://crates.io/api/v1/crates/jiff/0.2.46/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jiff",
+      "version": "1.0.3",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/jiff",
+      "source": "https://crates.io/api/v1/crates/jiff/1.0.3/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jni-sys-macros",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Robert Bragg <robert@sixbynine.org>"
+      ],
+      "repository": "https://github.com/jni-rs/jni-sys",
+      "source": "https://crates.io/api/v1/crates/jni-sys-macros/0.4.1/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jni-sys",
+      "version": "0.3.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "repository": "https://github.com/jni-rs/jni-sys",
+      "source": "https://crates.io/api/v1/crates/jni-sys/0.3.1/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jni-sys",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>",
+        "Robert Bragg <robert@sixbynine.org>"
+      ],
+      "repository": "https://github.com/jni-rs/jni-sys",
+      "source": "https://crates.io/api/v1/crates/jni-sys/0.4.1/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/1d85bd754b04ceec93e98e890edd1fa3c6a22e81bcb32135806beeccefa51cd1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jni",
+      "version": "0.21.1",
+      "license": "MIT/Apache-2.0",
+      "authors": [
+        "Josh Chase <josh@prevoty.com>"
+      ],
+      "repository": "https://github.com/jni-rs/jni-rs",
+      "source": "https://crates.io/api/v1/crates/jni/0.21.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/fea1d5bf3dd71605ce5d7d2ff695c1837e914c77195e523a86b5391716477960.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "json-patch",
+      "version": "5.0.0",
+      "license": "MIT/Apache-2.0",
+      "authors": [
+        "Ivan Dubrov <dubrov.ivan@gmail.com>"
+      ],
+      "repository": "https://github.com/idubrov/json-patch",
+      "source": "https://crates.io/api/v1/crates/json-patch/5.0.0/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/87f7527b1066337751f7f4d717089bf514ff8f7ee7d66c4c5b891b09e744ec11.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "jsonptr",
+      "version": "0.8.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "chance dinkins",
+        "André Sá de Mello <codasm@pm.me>",
+        "Oliver Wangler <oliver@wngr.de>"
+      ],
+      "repository": "https://github.com/chanced/jsonptr",
+      "source": "https://crates.io/api/v1/crates/jsonptr/0.8.2/download",
+      "texts": [
+        "licenses/texts/7320e6a3fa91141a06764cf2f24e7d32679f2bdd58e50daa647939fb612e817f.txt",
+        "licenses/texts/2bc107bdc18a74263d20bdefdb8073e17bc1a01b6b374dc5835683a33ee5ba7d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "libc",
+      "version": "0.2.191",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/rust-lang/libc",
+      "source": "https://crates.io/api/v1/crates/libc/0.2.191/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "litemap",
+      "version": "0.8.3",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/litemap/0.8.3/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "lock_api",
+      "version": "0.4.14",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Amanieu d'Antras <amanieu@gmail.com>"
+      ],
+      "repository": "https://github.com/Amanieu/parking_lot",
+      "source": "https://crates.io/api/v1/crates/lock_api/0.4.14/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "log",
+      "version": "0.4.35",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "repository": "https://github.com/rust-lang/log",
+      "source": "https://crates.io/api/v1/crates/log/0.4.35/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "markup5ever",
+      "version": "0.40.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The html5ever Project Developers"
+      ],
+      "repository": "https://github.com/servo/html5ever",
+      "source": "https://crates.io/api/v1/crates/markup5ever/0.40.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/86dd7f026f916daf7511e39951ad8ea8cf55a8db67ae64060dacf829761c18f3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "memchr",
+      "version": "2.8.3",
+      "license": "Unlicense OR MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>",
+        "bluss"
+      ],
+      "repository": "https://github.com/BurntSushi/memchr",
+      "source": "https://crates.io/api/v1/crates/memchr/2.8.3/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "mime",
+      "version": "0.3.18",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/hyperium/mime",
+      "source": "https://crates.io/api/v1/crates/mime/0.3.18/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/8b87502eddb2d7fa23d54ed2caf5681ab5fbbdc8eb553e8ade710240842f9097.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "miniz_oxide",
+      "version": "0.8.9",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "authors": [
+        "Frommi <daniil.liferenko@gmail.com>",
+        "oyvindln <oyvindln@users.noreply.github.com>",
+        "Rich Geldreich richgel99@gmail.com"
+      ],
+      "repository": "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide",
+      "source": "https://crates.io/api/v1/crates/miniz_oxide/0.8.9/download",
+      "texts": [
+        "licenses/texts/4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b.txt",
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d.txt",
+        "licenses/texts/0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "miniz_oxide",
+      "version": "0.9.1",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "authors": [
+        "Frommi <daniil.liferenko@gmail.com>",
+        "oyvindln <oyvindln@users.noreply.github.com>",
+        "Rich Geldreich richgel99@gmail.com"
+      ],
+      "repository": "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide",
+      "source": "https://crates.io/api/v1/crates/miniz_oxide/0.9.1/download",
+      "texts": [
+        "licenses/texts/4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b.txt",
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d.txt",
+        "licenses/texts/0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "mio",
+      "version": "1.2.5",
+      "license": "MIT",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>",
+        "Thomas de Zeeuw <thomasdezeeuw@gmail.com>",
+        "Tokio Contributors <team@tokio.rs>"
+      ],
+      "repository": "https://github.com/tokio-rs/mio",
+      "source": "https://crates.io/api/v1/crates/mio/1.2.5/download",
+      "texts": [
+        "licenses/texts/07919255c7e04793d8ea760d6c2ce32d19f9ff02bdbdde3ce90b1e1880929a9b.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ndk-context",
+      "version": "0.1.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Windowing contributors"
+      ],
+      "repository": "https://github.com/rust-windowing/android-ndk-rs",
+      "source": "https://crates.io/api/v1/crates/ndk-context/0.1.1/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ndk-sys",
+      "version": "0.6.0+11769913",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Windowing contributors"
+      ],
+      "repository": "https://github.com/rust-mobile/ndk",
+      "source": "https://crates.io/api/v1/crates/ndk-sys/0.6.0+11769913/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ndk",
+      "version": "0.9.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Mobile contributors"
+      ],
+      "repository": "https://github.com/rust-mobile/ndk",
+      "source": "https://crates.io/api/v1/crates/ndk/0.9.0/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "new_debug_unreachable",
+      "version": "1.0.6",
+      "license": "MIT",
+      "authors": [
+        "Matt Brubeck <mbrubeck@limpet.net>",
+        "Jonathan Reem <jonathan.reem@gmail.com>"
+      ],
+      "repository": "https://github.com/mbrubeck/rust-debug-unreachable",
+      "source": "https://crates.io/api/v1/crates/new_debug_unreachable/1.0.6/download",
+      "texts": [
+        "licenses/texts/f7715d38a3fa1b4ac97c5729740752505a39cb92ee83ab5b102aeb5eaa7cdea4.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "num_enum_derive",
+      "version": "0.7.6",
+      "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+      "authors": [
+        "Daniel Wagner-Hall <dawagner@gmail.com>",
+        "Daniel Henry-Mantilla <daniel.henry.mantilla@gmail.com>",
+        "Vincent Esche <regexident@gmail.com>"
+      ],
+      "repository": "https://github.com/illicitonion/num_enum",
+      "source": "https://crates.io/api/v1/crates/num_enum_derive/0.7.6/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/0be96d891d00e0ae0df75d7f3289b12871c000a1f5ac744f3b570768d4bb277c.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "num_enum",
+      "version": "0.7.6",
+      "license": "BSD-3-Clause OR MIT OR Apache-2.0",
+      "authors": [
+        "Daniel Wagner-Hall <dawagner@gmail.com>",
+        "Daniel Henry-Mantilla <daniel.henry.mantilla@gmail.com>",
+        "Vincent Esche <regexident@gmail.com>"
+      ],
+      "repository": "https://github.com/illicitonion/num_enum",
+      "source": "https://crates.io/api/v1/crates/num_enum/0.7.6/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/0be96d891d00e0ae0df75d7f3289b12871c000a1f5ac744f3b570768d4bb277c.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "num-conv",
+      "version": "0.2.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jacob Pratt <jacob@jhpratt.dev>"
+      ],
+      "repository": "https://github.com/jhpratt/num-conv",
+      "source": "https://crates.io/api/v1/crates/num-conv/0.2.2/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/e2e245f2b566d0bfafb0f6a04c16b82d710c4e6e7d799e39bb4ef6e541b85b98.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "num-traits",
+      "version": "0.2.19",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "repository": "https://github.com/rust-num/num-traits",
+      "source": "https://crates.io/api/v1/crates/num-traits/0.2.19/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "once_cell",
+      "version": "1.21.4",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Aleksey Kladov <aleksey.kladov@gmail.com>"
+      ],
+      "repository": "https://github.com/matklad/once_cell",
+      "source": "https://crates.io/api/v1/crates/once_cell/1.21.4/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "open",
+      "version": "5.4.5",
+      "license": "MIT",
+      "authors": [
+        "Sebastian Thiel <byronimo@gmail.com>"
+      ],
+      "repository": "https://github.com/Byron/open-rs",
+      "source": "https://crates.io/api/v1/crates/open/5.4.5/download",
+      "texts": [
+        "licenses/texts/e63690624d604aa626c3c62b6ead1a9f4a916d2260ac8132022acbafe2556045.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "option-ext",
+      "version": "0.2.0",
+      "license": "MPL-2.0",
+      "authors": [
+        "Simon Ochsenreither <simon@ochsenreither.de>"
+      ],
+      "repository": "https://github.com/soc/option-ext.git",
+      "source": "https://crates.io/api/v1/crates/option-ext/0.2.0/download",
+      "texts": [
+        "licenses/texts/66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "parking_lot_core",
+      "version": "0.9.12",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Amanieu d'Antras <amanieu@gmail.com>"
+      ],
+      "repository": "https://github.com/Amanieu/parking_lot",
+      "source": "https://crates.io/api/v1/crates/parking_lot_core/0.9.12/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "parking_lot",
+      "version": "0.12.5",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Amanieu d'Antras <amanieu@gmail.com>"
+      ],
+      "repository": "https://github.com/Amanieu/parking_lot",
+      "source": "https://crates.io/api/v1/crates/parking_lot/0.12.5/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "percent-encoding",
+      "version": "2.3.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The rust-url developers"
+      ],
+      "repository": "https://github.com/servo/rust-url/",
+      "source": "https://crates.io/api/v1/crates/percent-encoding/2.3.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "phf_codegen",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-phf/rust-phf",
+      "source": "https://crates.io/api/v1/crates/phf_codegen/0.14.0/download",
+      "texts": [
+        "licenses/texts/0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "phf_generator",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-phf/rust-phf",
+      "source": "https://crates.io/api/v1/crates/phf_generator/0.14.0/download",
+      "texts": [
+        "licenses/texts/0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "phf_macros",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-phf/rust-phf",
+      "source": "https://crates.io/api/v1/crates/phf_macros/0.14.0/download",
+      "texts": [
+        "licenses/texts/0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "phf_shared",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-phf/rust-phf",
+      "source": "https://crates.io/api/v1/crates/phf_shared/0.14.0/download",
+      "texts": [
+        "licenses/texts/0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "phf",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Steven Fackler <sfackler@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-phf/rust-phf",
+      "source": "https://crates.io/api/v1/crates/phf/0.14.0/download",
+      "texts": [
+        "licenses/texts/0ab4d106b6faac07fb6a051815fd1b4d862d730895e2d7d7358c2f13565e7a38.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "pin-project-lite",
+      "version": "0.2.18",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "https://github.com/taiki-e/pin-project-lite",
+      "source": "https://crates.io/api/v1/crates/pin-project-lite/0.2.18/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "plist",
+      "version": "1.10.5",
+      "license": "MIT",
+      "authors": [
+        "Ed Barnard <eabarnard@gmail.com>"
+      ],
+      "repository": "https://github.com/ebarnard/rust-plist/",
+      "source": "https://crates.io/api/v1/crates/plist/1.10.5/download",
+      "texts": [
+        "licenses/texts/b61cf1a75b378860940eb420fd0fd1d8e747fd5dae5f5a2f2c9cd4454e1db78a.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "png",
+      "version": "0.18.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The image-rs Developers"
+      ],
+      "repository": "https://github.com/image-rs/image-png",
+      "source": "https://crates.io/api/v1/crates/png/0.18.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/eaf40297c75da471f7cda1f3458e8d91b4b2ec866e609527a13acfa93b638652.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "potential_utf",
+      "version": "0.1.6",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/potential_utf/0.1.6/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "powerfmt",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jacob Pratt <jacob@jhpratt.dev>"
+      ],
+      "repository": "https://github.com/jhpratt/powerfmt",
+      "source": "https://crates.io/api/v1/crates/powerfmt/0.2.1/download",
+      "texts": [
+        "licenses/texts/195928f85a6d2b9a00bb0892a507b9bd08050a971e8b4e923fd0b82ab44f9063.txt",
+        "licenses/texts/070dbc7dda03a29296f2d58bdb9b7331af90f2abc9f31df22875d1eabaf29852.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "precomputed-hash",
+      "version": "0.1.1",
+      "license": "MIT",
+      "authors": [
+        "Emilio Cobos Álvarez <emilio@crisal.io>"
+      ],
+      "repository": "https://github.com/emilio/precomputed-hash",
+      "source": "https://crates.io/api/v1/crates/precomputed-hash/0.1.1/download",
+      "texts": [
+        "licenses/texts/7ca6700600dfa9c9497bf5556365067daa802c871ea78239f129309c7a2048f7.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "proc-macro-crate",
+      "version": "3.5.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Bastian Köcher <git@kchr.de>"
+      ],
+      "repository": "https://github.com/bkchr/proc-macro-crate",
+      "source": "https://crates.io/api/v1/crates/proc-macro-crate/3.5.0/download",
+      "texts": [
+        "licenses/texts/56a24963c5251611729d1b6cdd6510dd409e7a7a4ddb1955cd319c3a50678b31.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "proc-macro2",
+      "version": "1.0.107",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>",
+        "Alex Crichton <alex@alexcrichton.com>"
+      ],
+      "repository": "https://github.com/dtolnay/proc-macro2",
+      "source": "https://crates.io/api/v1/crates/proc-macro2/1.0.107/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "quick-xml",
+      "version": "0.42.0",
+      "license": "MIT",
+      "authors": [],
+      "repository": "https://github.com/tafia/quick-xml",
+      "source": "https://crates.io/api/v1/crates/quick-xml/0.42.0/download",
+      "texts": [
+        "licenses/texts/f0cf9b1c62bbe3bd3a69f5f79c7158f513f612b4940a0a812d1db39d605318bc.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "quote",
+      "version": "1.0.47",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/quote",
+      "source": "https://crates.io/api/v1/crates/quote/1.0.47/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "raw-window-handle",
+      "version": "0.6.2",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "authors": [
+        "Osspial <osspial@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-windowing/raw-window-handle",
+      "source": "https://crates.io/api/v1/crates/raw-window-handle/0.6.2/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9c5a80639a57c1c945570e7ebbca0706305849ce3c098021325cca9db2f7acc4.txt",
+        "licenses/texts/ae895c8576e682f310fb70d93d9f99b1dd82872094c54a8f6cdfe2ca5c2d6ecb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ref-cast-impl",
+      "version": "1.0.27",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/ref-cast",
+      "source": "https://crates.io/api/v1/crates/ref-cast-impl/1.0.27/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "ref-cast",
+      "version": "1.0.27",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/ref-cast",
+      "source": "https://crates.io/api/v1/crates/ref-cast/1.0.27/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "regex-automata",
+      "version": "0.4.19",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers",
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-lang/regex",
+      "source": "https://crates.io/api/v1/crates/regex-automata/0.4.19/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "regex-syntax",
+      "version": "0.8.12",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers",
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-lang/regex",
+      "source": "https://crates.io/api/v1/crates/regex-syntax/0.8.12/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "regex",
+      "version": "1.13.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Rust Project Developers",
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-lang/regex",
+      "source": "https://crates.io/api/v1/crates/regex/1.13.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "reqwest",
+      "version": "0.13.5",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/seanmonstar/reqwest",
+      "source": "https://crates.io/api/v1/crates/reqwest/0.13.5/download",
+      "texts": [
+        "licenses/texts/2ffc690bebe151fe6d903da809e36b6de0d692e075461f2862ef6bc6e51f7035.txt",
+        "licenses/texts/917c0fe02296eec634820b2758519e39278716bb0104f055cfee771bd7a4c534.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "rustc_version",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/djc/rustc-version-rs",
+      "source": "https://crates.io/api/v1/crates/rustc_version/0.4.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "rustc-hash",
+      "version": "2.1.3",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "The Rust Project Developers"
+      ],
+      "repository": "https://github.com/rust-lang/rustc-hash",
+      "source": "https://crates.io/api/v1/crates/rustc-hash/2.1.3/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "rustversion",
+      "version": "1.0.23",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/rustversion",
+      "source": "https://crates.io/api/v1/crates/rustversion/1.0.23/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "same-file",
+      "version": "1.0.6",
+      "license": "Unlicense/MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/same-file",
+      "source": "https://crates.io/api/v1/crates/same-file/1.0.6/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/cb3c929a05e6cbc9de9ab06a4c57eeb60ca8c724bef6c138c87d3a577e27aa14.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "schemars_derive",
+      "version": "0.8.22",
+      "license": "MIT",
+      "authors": [
+        "Graham Esau <gesau@hotmail.co.uk>"
+      ],
+      "repository": "https://github.com/GREsau/schemars",
+      "source": "https://crates.io/api/v1/crates/schemars_derive/0.8.22/download",
+      "texts": [
+        "licenses/texts/1954992a2b32e8a2af24a4c11b726902e344c1934b947a77f04d404908f8db30.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "schemars",
+      "version": "0.8.22",
+      "license": "MIT",
+      "authors": [
+        "Graham Esau <gesau@hotmail.co.uk>"
+      ],
+      "repository": "https://github.com/GREsau/schemars",
+      "source": "https://crates.io/api/v1/crates/schemars/0.8.22/download",
+      "texts": [
+        "licenses/texts/1954992a2b32e8a2af24a4c11b726902e344c1934b947a77f04d404908f8db30.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "schemars",
+      "version": "0.9.0",
+      "license": "MIT",
+      "authors": [
+        "Graham Esau <gesau@hotmail.co.uk>"
+      ],
+      "repository": "https://github.com/GREsau/schemars",
+      "source": "https://crates.io/api/v1/crates/schemars/0.9.0/download",
+      "texts": [
+        "licenses/texts/1954992a2b32e8a2af24a4c11b726902e344c1934b947a77f04d404908f8db30.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "schemars",
+      "version": "1.2.3",
+      "license": "MIT",
+      "authors": [
+        "Graham Esau <gesau@hotmail.co.uk>"
+      ],
+      "repository": "https://github.com/GREsau/schemars",
+      "source": "https://crates.io/api/v1/crates/schemars/1.2.3/download",
+      "texts": [
+        "licenses/texts/1954992a2b32e8a2af24a4c11b726902e344c1934b947a77f04d404908f8db30.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "scopeguard",
+      "version": "1.2.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "bluss"
+      ],
+      "repository": "https://github.com/bluss/scopeguard",
+      "source": "https://crates.io/api/v1/crates/scopeguard/1.2.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/fb77f0a9c53e473abe5103c8632ef9f0f2874d4fb3f17cb2d8c661aab9cee9d7.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "selectors",
+      "version": "0.41.0",
+      "license": "MPL-2.0",
+      "authors": [
+        "The Servo Project Developers"
+      ],
+      "repository": "https://github.com/servo/stylo",
+      "source": "https://crates.io/api/v1/crates/selectors/0.41.0/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "semver",
+      "version": "1.0.28",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/semver",
+      "source": "https://crates.io/api/v1/crates/semver/1.0.28/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_core",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "source": "https://crates.io/api/v1/crates/serde_core/1.0.229/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_derive_internals",
+      "version": "0.29.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "source": "https://crates.io/api/v1/crates/serde_derive_internals/0.29.1/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_derive",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "source": "https://crates.io/api/v1/crates/serde_derive/1.0.229/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_json",
+      "version": "1.0.154",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/serde-rs/json",
+      "source": "https://crates.io/api/v1/crates/serde_json/1.0.154/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_repr",
+      "version": "0.1.21",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/serde-repr",
+      "source": "https://crates.io/api/v1/crates/serde_repr/0.1.21/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_spanned",
+      "version": "1.1.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/toml-rs/toml",
+      "source": "https://crates.io/api/v1/crates/serde_spanned/1.1.3/download",
+      "texts": [
+        "licenses/texts/2615b7a45c2002e13fac0f82d941c36df1e6982519e73ef572b9a83f4d98d01e.txt",
+        "licenses/texts/6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_with_macros",
+      "version": "3.25.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jonas Bushart"
+      ],
+      "repository": "https://github.com/jonasbb/serde_with/",
+      "source": "https://crates.io/api/v1/crates/serde_with_macros/3.25.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde_with",
+      "version": "3.25.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jonas Bushart",
+        "Marcin Kaźmierczak"
+      ],
+      "repository": "https://github.com/jonasbb/serde_with/",
+      "source": "https://crates.io/api/v1/crates/serde_with/3.25.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde-untagged",
+      "version": "0.1.9",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/serde-untagged",
+      "source": "https://crates.io/api/v1/crates/serde-untagged/0.1.9/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serde",
+      "version": "1.0.229",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Erick Tryzelaar <erick.tryzelaar@gmail.com>",
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/serde-rs/serde",
+      "source": "https://crates.io/api/v1/crates/serde/1.0.229/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serialize-to-javascript-impl",
+      "version": "0.1.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Chip Reed <chip@chip.sh>"
+      ],
+      "repository": "https://github.com/chippers/serialize-to-javascript",
+      "source": "https://crates.io/api/v1/crates/serialize-to-javascript-impl/0.1.2/download",
+      "texts": [
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/e53a7165e8bc3ced5e5628404b3d2d28ecc14ad720f1c09ba28385d5151ecf93.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "serialize-to-javascript",
+      "version": "0.1.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Chip Reed <chip@chip.sh>"
+      ],
+      "repository": "https://github.com/chippers/serialize-to-javascript",
+      "source": "https://crates.io/api/v1/crates/serialize-to-javascript/0.1.2/download",
+      "texts": [
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/e53a7165e8bc3ced5e5628404b3d2d28ecc14ad720f1c09ba28385d5151ecf93.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "servo_arc",
+      "version": "0.5.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Servo Project Developers"
+      ],
+      "repository": "https://github.com/servo/stylo",
+      "source": "https://crates.io/api/v1/crates/servo_arc/0.5.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "sha2",
+      "version": "0.11.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "RustCrypto Developers"
+      ],
+      "repository": "https://github.com/RustCrypto/hashes",
+      "source": "https://crates.io/api/v1/crates/sha2/0.11.2/download",
+      "texts": [
+        "licenses/texts/6aed14a79871456730ce9c74d0e927e9097e63b4085c4395af363d431ede5c8f.txt",
+        "licenses/texts/831e0f43ad0bf014c1c4fec5767aae470434c1d66d6e671be2d823e729063e25.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "shlex",
+      "version": "2.0.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "comex <comexk@gmail.com>",
+        "Fenhl <fenhl@fenhl.net>",
+        "Adrian Taylor <adetaylor@chromium.org>",
+        "Alex Touchet <alextouchet@outlook.com>",
+        "Daniel Parks <dp+git@oxidized.org>",
+        "Garrett Berg <googberg@gmail.com>"
+      ],
+      "repository": "https://github.com/comex/rust-shlex",
+      "source": "https://crates.io/api/v1/crates/shlex/2.0.1/download",
+      "texts": [
+        "licenses/texts/553fffcd9b1cb158bc3e9edc35da85ca5c3b3d7d2e61c883ebcfa8a65814b583.txt",
+        "licenses/texts/4455bf75a91154108304cb283e0fea9948c14f13e20d60887cf2552449dea3b1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "simd-adler32",
+      "version": "0.3.10",
+      "license": "MIT",
+      "authors": [
+        "Marvin Countryman <me@maar.vin>"
+      ],
+      "repository": "https://github.com/mcountryman/simd-adler32",
+      "source": "https://crates.io/api/v1/crates/simd-adler32/0.3.10/download",
+      "texts": [
+        "licenses/texts/42a35170233e83e18856792e748de4c1ce4a63b2afce9a370c89ef3fe23f9f2d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "siphasher",
+      "version": "1.0.4",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Frank Denis <github@pureftpd.org>"
+      ],
+      "repository": "https://github.com/jedisct1/rust-siphash",
+      "source": "https://crates.io/api/v1/crates/siphasher/1.0.4/download",
+      "texts": [
+        "licenses/texts/c962ee4d1d05ddc138b202b2540219ebc57893fcf97b364852094a9a94ce1365.txt",
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/f9c4c77baa3828004ee54b8a4f2db2e88ed44a6237a493965bf551fac0fcb62d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "slab",
+      "version": "0.4.12",
+      "license": "MIT",
+      "authors": [
+        "Carl Lerche <me@carllerche.com>"
+      ],
+      "repository": "https://github.com/tokio-rs/slab",
+      "source": "https://crates.io/api/v1/crates/slab/0.4.12/download",
+      "texts": [
+        "licenses/texts/8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "smallvec",
+      "version": "1.16.6",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Servo Project Developers"
+      ],
+      "repository": "https://github.com/smallvec/smallvec",
+      "source": "https://crates.io/api/v1/crates/smallvec/1.16.6/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "socket2",
+      "version": "0.6.5",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Alex Crichton <alex@alexcrichton.com>",
+        "Thomas de Zeeuw <thomasdezeeuw@gmail.com>"
+      ],
+      "repository": "https://github.com/rust-lang/socket2",
+      "source": "https://crates.io/api/v1/crates/socket2/0.6.5/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Robert Grosse <n210241048576@gmail.com>"
+      ],
+      "repository": "https://github.com/storyyeller/stable_deref_trait",
+      "source": "https://crates.io/api/v1/crates/stable_deref_trait/1.2.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/3c125f249fc6fb19f2415d027a0d9a170860583960ea53d08ea1d2b3f269d153.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "static_vcruntime",
+      "version": "3.0.0",
+      "license": "MIT OR Apache-2.0 OR Zlib",
+      "authors": [],
+      "repository": "https://github.com/ChrisDenton/static_vcruntime",
+      "source": "https://crates.io/api/v1/crates/static_vcruntime/3.0.0/download",
+      "texts": [
+        "licenses/texts/b9290e9d37bc53272ff4f3fb392c1762169fc0a8b797d164803049c81eacb48c.txt",
+        "licenses/texts/e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb.txt",
+        "licenses/texts/748c208045a6f00734dbc85a1c0e401c9a25e1f83fc756e99916750dbd2469a7.txt",
+        "licenses/texts/c1ff532091cac33bdecedf7268ff4f9bc3ddcffba494249fb723033e9e782f1a.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "string_cache_codegen",
+      "version": "0.11.2",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Servo Project Developers"
+      ],
+      "repository": "https://github.com/servo/string-cache",
+      "source": "https://crates.io/api/v1/crates/string_cache_codegen/0.11.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/62065228e42caebca7e7d7db1204cbb867033de5982ca4009928915e4095f3a3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "string_cache",
+      "version": "0.11.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The Servo Project Developers"
+      ],
+      "repository": "https://github.com/servo/string-cache",
+      "source": "https://crates.io/api/v1/crates/string_cache/0.11.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/62065228e42caebca7e7d7db1204cbb867033de5982ca4009928915e4095f3a3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "strsim",
+      "version": "0.11.1",
+      "license": "MIT",
+      "authors": [
+        "Danny Guo <danny@dannyguo.com>",
+        "maxbachmann <oss@maxbachmann.de>"
+      ],
+      "repository": "https://github.com/rapidfuzz/strsim-rs",
+      "source": "https://crates.io/api/v1/crates/strsim/0.11.1/download",
+      "texts": [
+        "licenses/texts/1e697ce8d21401fbf1bddd9b5c3fd4c4c79ae1e3bdf51f81761c85e11d5a89cd.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "syn",
+      "version": "2.0.119",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/syn",
+      "source": "https://crates.io/api/v1/crates/syn/2.0.119/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "syn",
+      "version": "3.0.10",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/syn",
+      "source": "https://crates.io/api/v1/crates/syn/3.0.10/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "sync_wrapper",
+      "version": "1.0.2",
+      "license": "Apache-2.0",
+      "authors": [
+        "Actyx AG <developer@actyx.io>"
+      ],
+      "repository": "https://github.com/Actyx/sync_wrapper",
+      "source": "https://crates.io/api/v1/crates/sync_wrapper/1.0.2/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "synstructure",
+      "version": "0.14.0",
+      "license": "MIT",
+      "authors": [
+        "Nika Layzell <nika@thelayzells.com>"
+      ],
+      "repository": "https://github.com/mystor/synstructure",
+      "source": "https://crates.io/api/v1/crates/synstructure/0.14.0/download",
+      "texts": [
+        "licenses/texts/219920e865eee70b7dcfc948a86b099e7f4fe2de01bcca2ca9a20c0a033f2b59.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tao-macros",
+      "version": "0.1.4",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tao",
+      "source": "https://crates.io/api/v1/crates/tao-macros/0.1.4/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ca52f53b2ee0b6a96d77d8ae0cb1b4624080dd0274c97f1cece24efaf4e145f2.txt",
+        "licenses/texts/8f96817f33d08e1248cec9eb99fa8407c246d0c5a27f971aa4feada07634a3b4.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tao",
+      "version": "0.38.0",
+      "license": "Apache-2.0",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy",
+        "The winit contributors"
+      ],
+      "repository": "https://github.com/tauri-apps/tao",
+      "source": "https://crates.io/api/v1/crates/tao/0.38.0/download",
+      "texts": [
+        "licenses/texts/a8ad31b1c3f40dca5a84119351b8fa8ddc868edd77fad8a8ebf6d8f2d16fa4ae.txt",
+        "licenses/texts/02b6448337b757772d90e5f31caaa0f9e6afaad2221c01771d0a3deaa4d4196c.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-build",
+      "version": "2.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-build/2.8.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-codegen",
+      "version": "2.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-codegen/2.8.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-macros",
+      "version": "2.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-macros/2.8.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-plugin-opener",
+      "version": "2.7.3",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/plugins-workspace",
+      "source": "https://crates.io/api/v1/crates/tauri-plugin-opener/2.7.3/download",
+      "texts": [
+        "licenses/texts/9c1db6b7e7eb83e1cb2af973b5df2bdc63651ede0f38506ab98dfa0940487759.txt",
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-plugin",
+      "version": "2.8.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-plugin/2.8.0/download",
+      "texts": []
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-runtime-wry",
+      "version": "2.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-runtime-wry/2.13.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-runtime",
+      "version": "2.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-runtime/2.13.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-utils",
+      "version": "2.11.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri-utils/2.11.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri-winres",
+      "version": "0.3.7",
+      "license": "MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy",
+        "Max Resch <resch.max@gmail.com>"
+      ],
+      "repository": "https://github.com/tauri-apps/winres",
+      "source": "https://crates.io/api/v1/crates/tauri-winres/0.3.7/download",
+      "texts": [
+        "licenses/texts/d9fa6b0e6fed50d4961b9c931587af6bd127df13e9473418d3e324f427db4f06.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tauri",
+      "version": "2.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/tauri",
+      "source": "https://crates.io/api/v1/crates/tauri/2.13.0/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tendril",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Keegan McAllister <mcallister.keegan@gmail.com>",
+        "Simon Sapin <simon.sapin@exyr.org>",
+        "Chris Morgan <me@chrismorgan.info>"
+      ],
+      "repository": "https://github.com/servo/html5ever",
+      "source": "https://crates.io/api/v1/crates/tendril/0.5.1/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/60a7062291b01ba068f300612cdbdc20382ac1d4934f07bcdd7167c15299f309.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "thiserror-impl",
+      "version": "1.0.69",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/thiserror",
+      "source": "https://crates.io/api/v1/crates/thiserror-impl/1.0.69/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "thiserror-impl",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/thiserror",
+      "source": "https://crates.io/api/v1/crates/thiserror-impl/2.0.21/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "thiserror",
+      "version": "1.0.69",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/thiserror",
+      "source": "https://crates.io/api/v1/crates/thiserror/1.0.69/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "thiserror",
+      "version": "2.0.21",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/thiserror",
+      "source": "https://crates.io/api/v1/crates/thiserror/2.0.21/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "time-core",
+      "version": "0.1.9",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jacob Pratt <open-source@jhpratt.dev>",
+        "Time contributors"
+      ],
+      "repository": "https://github.com/time-rs/time",
+      "source": "https://crates.io/api/v1/crates/time-core/0.1.9/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/2537228d9a1b44a5dc595241349cae7090b326c8de165aaf89bfddef4a00d0fc.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "time-macros",
+      "version": "0.2.32",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jacob Pratt <open-source@jhpratt.dev>",
+        "Time contributors"
+      ],
+      "repository": "https://github.com/time-rs/time",
+      "source": "https://crates.io/api/v1/crates/time-macros/0.2.32/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/2537228d9a1b44a5dc595241349cae7090b326c8de165aaf89bfddef4a00d0fc.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "time",
+      "version": "0.3.55",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "Jacob Pratt <open-source@jhpratt.dev>",
+        "Time contributors"
+      ],
+      "repository": "https://github.com/time-rs/time",
+      "source": "https://crates.io/api/v1/crates/time/0.3.55/download",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/2537228d9a1b44a5dc595241349cae7090b326c8de165aaf89bfddef4a00d0fc.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tinystr",
+      "version": "0.8.5",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/tinystr/0.8.5/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tinyvec",
+      "version": "1.13.3",
+      "license": "Zlib OR Apache-2.0 OR MIT",
+      "authors": [
+        "Lokathor <zefria@gmail.com>"
+      ],
+      "repository": "https://github.com/Lokathor/tinyvec",
+      "source": "https://crates.io/api/v1/crates/tinyvec/1.13.3/download",
+      "texts": [
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/fd80a26fbb3f644af1fa994134446702932968519797227e07a1368dea80f0bc.txt",
+        "licenses/texts/84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tokio-util",
+      "version": "0.7.20",
+      "license": "MIT",
+      "authors": [
+        "Tokio Contributors <team@tokio.rs>"
+      ],
+      "repository": "https://github.com/tokio-rs/tokio",
+      "source": "https://crates.io/api/v1/crates/tokio-util/0.7.20/download",
+      "texts": [
+        "licenses/texts/253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tokio",
+      "version": "1.54.1",
+      "license": "MIT",
+      "authors": [
+        "Tokio Contributors <team@tokio.rs>"
+      ],
+      "repository": "https://github.com/tokio-rs/tokio",
+      "source": "https://crates.io/api/v1/crates/tokio/1.54.1/download",
+      "texts": [
+        "licenses/texts/253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "toml_datetime",
+      "version": "1.1.3+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/toml-rs/toml",
+      "source": "https://crates.io/api/v1/crates/toml_datetime/1.1.3+spec-1.1.0/download",
+      "texts": [
+        "licenses/texts/2615b7a45c2002e13fac0f82d941c36df1e6982519e73ef572b9a83f4d98d01e.txt",
+        "licenses/texts/6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "toml_edit",
+      "version": "0.25.21+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/toml-rs/toml",
+      "source": "https://crates.io/api/v1/crates/toml_edit/0.25.21+spec-1.1.0/download",
+      "texts": [
+        "licenses/texts/2615b7a45c2002e13fac0f82d941c36df1e6982519e73ef572b9a83f4d98d01e.txt",
+        "licenses/texts/6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "toml_parser",
+      "version": "1.1.7+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/toml-rs/toml",
+      "source": "https://crates.io/api/v1/crates/toml_parser/1.1.7+spec-1.1.0/download",
+      "texts": [
+        "licenses/texts/2615b7a45c2002e13fac0f82d941c36df1e6982519e73ef572b9a83f4d98d01e.txt",
+        "licenses/texts/6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "toml_writer",
+      "version": "1.2.0+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/toml-rs/toml",
+      "source": "https://crates.io/api/v1/crates/toml_writer/1.2.0+spec-1.1.0/download",
+      "texts": [
+        "licenses/texts/2615b7a45c2002e13fac0f82d941c36df1e6982519e73ef572b9a83f4d98d01e.txt",
+        "licenses/texts/6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "toml",
+      "version": "1.2.3+spec-1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/toml-rs/toml",
+      "source": "https://crates.io/api/v1/crates/toml/1.2.3+spec-1.1.0/download",
+      "texts": [
+        "licenses/texts/2615b7a45c2002e13fac0f82d941c36df1e6982519e73ef572b9a83f4d98d01e.txt",
+        "licenses/texts/6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tower-http",
+      "version": "0.6.11",
+      "license": "MIT",
+      "authors": [
+        "Tower Maintainers <team@tower-rs.com>"
+      ],
+      "repository": "https://github.com/tower-rs/tower-http",
+      "source": "https://crates.io/api/v1/crates/tower-http/0.6.11/download",
+      "texts": [
+        "licenses/texts/5049cf464977eff4b4fcfa7988d84e74116956a3eb9d5f1d451b3f828f945233.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tower-layer",
+      "version": "0.3.3",
+      "license": "MIT",
+      "authors": [
+        "Tower Maintainers <team@tower-rs.com>"
+      ],
+      "repository": "https://github.com/tower-rs/tower",
+      "source": "https://crates.io/api/v1/crates/tower-layer/0.3.3/download",
+      "texts": [
+        "licenses/texts/4249c8e6c5ebb85f97c77e6457c6fafc1066406eb8f1ef61e796fbdc5ff18482.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tower-service",
+      "version": "0.3.3",
+      "license": "MIT",
+      "authors": [
+        "Tower Maintainers <team@tower-rs.com>"
+      ],
+      "repository": "https://github.com/tower-rs/tower",
+      "source": "https://crates.io/api/v1/crates/tower-service/0.3.3/download",
+      "texts": [
+        "licenses/texts/4249c8e6c5ebb85f97c77e6457c6fafc1066406eb8f1ef61e796fbdc5ff18482.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tower",
+      "version": "0.5.3",
+      "license": "MIT",
+      "authors": [
+        "Tower Maintainers <team@tower-rs.com>"
+      ],
+      "repository": "https://github.com/tower-rs/tower",
+      "source": "https://crates.io/api/v1/crates/tower/0.5.3/download",
+      "texts": [
+        "licenses/texts/4249c8e6c5ebb85f97c77e6457c6fafc1066406eb8f1ef61e796fbdc5ff18482.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tracing-attributes",
+      "version": "0.1.31",
+      "license": "MIT",
+      "authors": [
+        "Tokio Contributors <team@tokio.rs>",
+        "Eliza Weisman <eliza@buoyant.io>",
+        "David Barsky <dbarsky@amazon.com>"
+      ],
+      "repository": "https://github.com/tokio-rs/tracing",
+      "source": "https://crates.io/api/v1/crates/tracing-attributes/0.1.31/download",
+      "texts": [
+        "licenses/texts/898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tracing-core",
+      "version": "0.1.36",
+      "license": "MIT",
+      "authors": [
+        "Tokio Contributors <team@tokio.rs>"
+      ],
+      "repository": "https://github.com/tokio-rs/tracing",
+      "source": "https://crates.io/api/v1/crates/tracing-core/0.1.36/download",
+      "texts": [
+        "licenses/texts/898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "tracing",
+      "version": "0.1.44",
+      "license": "MIT",
+      "authors": [
+        "Eliza Weisman <eliza@buoyant.io>",
+        "Tokio Contributors <team@tokio.rs>"
+      ],
+      "repository": "https://github.com/tokio-rs/tracing",
+      "source": "https://crates.io/api/v1/crates/tracing/0.1.44/download",
+      "texts": [
+        "licenses/texts/898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "try-lock",
+      "version": "0.2.5",
+      "license": "MIT",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/seanmonstar/try-lock",
+      "source": "https://crates.io/api/v1/crates/try-lock/0.2.5/download",
+      "texts": [
+        "licenses/texts/8b62775bacdfa5ae8390519b7cdf7ab7d6c53f008981f1b9abd6135ef745b67e.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "typeid",
+      "version": "1.0.3",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/typeid",
+      "source": "https://crates.io/api/v1/crates/typeid/1.0.3/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "typenum",
+      "version": "1.20.1",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/paholg/typenum",
+      "source": "https://crates.io/api/v1/crates/typenum/1.20.1/download",
+      "texts": [
+        "licenses/texts/36bb253818ac13761081556ff5c457d626da9df1eb4f56194d9ad3926c418a68.txt",
+        "licenses/texts/adb48f9ee5be072e48dea05c2a289da330aae14467f7474c4a1f00a81cf8d5ef.txt",
+        "licenses/texts/a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "unicode-ident",
+      "version": "1.0.27",
+      "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/unicode-ident",
+      "source": "https://crates.io/api/v1/crates/unicode-ident/1.0.27/download",
+      "texts": [
+        "licenses/texts/b30df9a48463d1c99c6a66cdee623b1b0832c3811d58a80b338268d71cea190e.txt",
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt",
+        "licenses/texts/f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "url",
+      "version": "2.5.9",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The rust-url developers"
+      ],
+      "repository": "https://github.com/servo/rust-url",
+      "source": "https://crates.io/api/v1/crates/url/2.5.9/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/b38f11f6096706e6de553dabe2a7ed142d59b6fa8c97e290c67496154745cdd5.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "urlpattern",
+      "version": "0.6.0",
+      "license": "MIT",
+      "authors": [
+        "the Deno authors",
+        "crowlKats <crowlkats@toaxl.com>"
+      ],
+      "repository": "https://github.com/denoland/rust-urlpattern",
+      "source": "https://crates.io/api/v1/crates/urlpattern/0.6.0/download",
+      "texts": [
+        "licenses/texts/5cf1c9dc617e4cad7fa03181ff893601ad5243aa3be527ef39034e1cd6377676.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "utf_types",
+      "version": "1.0.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Henri Sivonen <hsivonen@hsivonen.fi>"
+      ],
+      "repository": "https://github.com/hsivonen/utf_types",
+      "source": "https://crates.io/api/v1/crates/utf_types/1.0.0/download",
+      "texts": [
+        "licenses/texts/3210be7332b5bdf48eb24a945258b9f38616a2cceb0dfc06e3c3c7e9740475a0.txt",
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "utf8_iter",
+      "version": "1.1.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Henri Sivonen <hsivonen@hsivonen.fi>"
+      ],
+      "repository": "https://github.com/hsivonen/utf8_iter",
+      "source": "https://crates.io/api/v1/crates/utf8_iter/1.1.0/download",
+      "texts": [
+        "licenses/texts/c30152c94a6d75e021adbc52b3a52470366a46edb917e17deae3259251af244c.txt",
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/3fa4ca83dcc9237839b1bdeb2e6d16bdfb5ec0c5ce42b24694d8bbf0dcbef72c.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "uuid",
+      "version": "1.29.3",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "https://github.com/uuid-rs/uuid",
+      "source": "https://crates.io/api/v1/crates/uuid/1.29.3/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/436bc5a105d8e57dcd8778730f3754f7bf39c14d2f530e4cde4bd2d17a83ec3d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "version_check",
+      "version": "0.9.5",
+      "license": "MIT/Apache-2.0",
+      "authors": [
+        "Sergio Benitez <sb@sergio.bz>"
+      ],
+      "repository": "https://github.com/SergioBenitez/version_check",
+      "source": "https://crates.io/api/v1/crates/version_check/0.9.5/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/b7e650f3fce5c53249d1cdc608b54df156a97edd636cf9d23498d0cfe7aec63e.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "walkdir",
+      "version": "2.5.1",
+      "license": "Unlicense/MIT",
+      "authors": [
+        "Andrew Gallant <jamslam@gmail.com>"
+      ],
+      "repository": "https://github.com/BurntSushi/walkdir",
+      "source": "https://crates.io/api/v1/crates/walkdir/2.5.1/download",
+      "texts": [
+        "licenses/texts/01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f.txt",
+        "licenses/texts/0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "want",
+      "version": "0.3.2",
+      "license": "MIT",
+      "authors": [
+        "Sean McArthur <sean@seanmonstar.com>"
+      ],
+      "repository": "https://github.com/seanmonstar/want",
+      "source": "https://crates.io/api/v1/crates/want/0.3.2/download",
+      "texts": [
+        "licenses/texts/96d741569b18c61043e5ad2b8505b5e4891a27994b732b1da9f86f46be67f59a.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "web_atoms",
+      "version": "0.3.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [
+        "The html5ever Project Developers"
+      ],
+      "repository": "https://github.com/servo/html5ever",
+      "source": "https://crates.io/api/v1/crates/web_atoms/0.3.0/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/86dd7f026f916daf7511e39951ad8ea8cf55a8db67ae64060dacf829761c18f3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "web-time",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "authors": [],
+      "repository": "https://github.com/daxpedda/web-time",
+      "source": "https://crates.io/api/v1/crates/web-time/1.1.0/download",
+      "texts": [
+        "licenses/texts/485215d5d9408bdaed32850aac9e7e3f7b2cca1af0c6a7d8c39c9a5bb83a7af1.txt",
+        "licenses/texts/f428305bbf2e70fbd807af0f3c7ac1b7acfb95311640f451e9d2e48db6d7e96b.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "winnow",
+      "version": "1.0.5",
+      "license": "MIT",
+      "authors": [],
+      "repository": "https://github.com/winnow-rs/winnow",
+      "source": "https://crates.io/api/v1/crates/winnow/1.0.5/download",
+      "texts": [
+        "licenses/texts/cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "writeable",
+      "version": "0.6.4",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/writeable/0.6.4/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "wry",
+      "version": "0.58.2",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [
+        "Tauri Programme within The Commons Conservancy"
+      ],
+      "repository": "https://github.com/tauri-apps/wry",
+      "source": "https://crates.io/api/v1/crates/wry/0.58.2/download",
+      "texts": [
+        "licenses/texts/143368af9701a24ebaf89fe5310ad8116ca71e8e99f17415c0dd893f6a256ae4.txt",
+        "licenses/texts/ef88893533af22ffbb68ceef0724ba1389518df26165a34f3c99ad30b884df4f.txt",
+        "licenses/texts/f73041468536d0b5fd1a6610fa3f317e3dc6cf9a0c0591a5529d6556a0d8a2c3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "yoke-derive",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "authors": [
+        "Manish Goregaokar <manishsmail@gmail.com>"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/yoke-derive/0.8.4/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "yoke",
+      "version": "0.8.4",
+      "license": "Unicode-3.0",
+      "authors": [
+        "Manish Goregaokar <manishsmail@gmail.com>"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/yoke/0.8.4/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zerofrom-derive",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "authors": [
+        "Manish Goregaokar <manishsmail@gmail.com>"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/zerofrom-derive/0.1.8/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/zerofrom/0.1.8/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zerotrie",
+      "version": "0.2.5",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/zerotrie/0.2.5/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zerovec-derive",
+      "version": "0.11.7",
+      "license": "Unicode-3.0",
+      "authors": [
+        "Manish Goregaokar <manishsmail@gmail.com>"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/zerovec-derive/0.11.7/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zerovec",
+      "version": "0.11.9",
+      "license": "Unicode-3.0",
+      "authors": [
+        "The ICU4X Project Developers"
+      ],
+      "repository": "https://github.com/unicode-org/icu4x",
+      "source": "https://crates.io/api/v1/crates/zerovec/0.11.9/download",
+      "texts": [
+        "licenses/texts/f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zlib-rs",
+      "version": "0.6.9",
+      "license": "Zlib",
+      "authors": [],
+      "repository": "https://github.com/trifectatechfoundation/zlib-rs",
+      "source": "https://crates.io/api/v1/crates/zlib-rs/0.6.9/download",
+      "texts": [
+        "licenses/texts/e72111c52b7d96ebe25348dee19f0744f444d3c95ae6b1ecb6ccaecc5bce05ba.txt"
+      ]
+    },
+    {
+      "ecosystem": "Cargo",
+      "name": "zmij",
+      "version": "1.0.23",
+      "license": "MIT",
+      "authors": [
+        "David Tolnay <dtolnay@gmail.com>"
+      ],
+      "repository": "https://github.com/dtolnay/zmij",
+      "source": "https://crates.io/api/v1/crates/zmij/1.0.23/download",
+      "texts": [
+        "licenses/texts/23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.activity:activity-ktx",
+      "version": "1.10.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/activity/activity-ktx/1.10.1/activity-ktx-1.10.1-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.activity:activity",
+      "version": "1.10.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/activity/activity/1.10.1/activity-1.10.1-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.annotation:annotation-experimental",
+      "version": "1.4.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-experimental/1.4.1/annotation-experimental-1.4.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.annotation:annotation-jvm",
+      "version": "1.9.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation-jvm/1.9.1/annotation-jvm-1.9.1-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.annotation:annotation",
+      "version": "1.9.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.9.1/annotation-1.9.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.appcompat:appcompat-resources",
+      "version": "1.7.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat-resources/1.7.1/appcompat-resources-1.7.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.appcompat:appcompat",
+      "version": "1.7.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/appcompat/appcompat/1.7.1/appcompat-1.7.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.arch.core:core-common",
+      "version": "2.2.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-common/2.2.0/core-common-2.2.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.arch.core:core-runtime",
+      "version": "2.2.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/arch/core/core-runtime/2.2.0/core-runtime-2.2.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.browser:browser",
+      "version": "1.8.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/browser/browser/1.8.0/browser-1.8.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.cardview:cardview",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/cardview/cardview/1.0.0/cardview-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.collection:collection",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/collection/collection/1.1.0/collection-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.concurrent:concurrent-futures",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.constraintlayout:constraintlayout-solver",
+      "version": "2.0.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/constraintlayout/constraintlayout-solver/2.0.1/constraintlayout-solver-2.0.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.constraintlayout:constraintlayout",
+      "version": "2.0.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/constraintlayout/constraintlayout/2.0.1/constraintlayout-2.0.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.coordinatorlayout:coordinatorlayout",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/coordinatorlayout/coordinatorlayout/1.1.0/coordinatorlayout-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.core:core-ktx",
+      "version": "1.13.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/core/core-ktx/1.13.1/core-ktx-1.13.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.core:core-viewtree",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/core/core-viewtree/1.0.0/core-viewtree-1.0.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.core:core",
+      "version": "1.13.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/core/core/1.13.1/core-1.13.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.cursoradapter:cursoradapter",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/cursoradapter/cursoradapter/1.0.0/cursoradapter-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.customview:customview",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.1.0/customview-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.documentfile:documentfile",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/documentfile/documentfile/1.0.0/documentfile-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.drawerlayout:drawerlayout",
+      "version": "1.1.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/drawerlayout/drawerlayout/1.1.1/drawerlayout-1.1.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.dynamicanimation:dynamicanimation",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/dynamicanimation/dynamicanimation/1.0.0/dynamicanimation-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.emoji2:emoji2-views-helper",
+      "version": "1.3.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2-views-helper/1.3.0/emoji2-views-helper-1.3.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.emoji2:emoji2",
+      "version": "1.3.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.3.0/emoji2-1.3.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.fragment:fragment",
+      "version": "1.5.4",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.5.4/fragment-1.5.4-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.interpolator:interpolator",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/interpolator/interpolator/1.0.0/interpolator-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.legacy:legacy-support-core-utils",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/legacy/legacy-support-core-utils/1.0.0/legacy-support-core-utils-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-common-jvm",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common-jvm/2.10.0/lifecycle-common-jvm-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-common",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-common/2.10.0/lifecycle-common-2.10.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-livedata-core-ktx",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core-ktx/2.10.0/lifecycle-livedata-core-ktx-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-livedata-core",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata-core/2.10.0/lifecycle-livedata-core-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-livedata",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-livedata/2.10.0/lifecycle-livedata-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-process",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-process/2.10.0/lifecycle-process-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-runtime-android",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-android/2.10.0/lifecycle-runtime-android-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-runtime-ktx-android",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx-android/2.10.0/lifecycle-runtime-ktx-android-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-runtime-ktx",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx/2.10.0/lifecycle-runtime-ktx-2.10.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-runtime",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime/2.10.0/lifecycle-runtime-2.10.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-android",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-android/2.10.0/lifecycle-viewmodel-android-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-ktx",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-ktx/2.10.0/lifecycle-viewmodel-ktx-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate-android/2.10.0/lifecycle-viewmodel-savedstate-android-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-viewmodel-savedstate",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel-savedstate/2.10.0/lifecycle-viewmodel-savedstate-2.10.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.lifecycle:lifecycle-viewmodel",
+      "version": "2.10.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-viewmodel/2.10.0/lifecycle-viewmodel-2.10.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.loader:loader",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/loader/loader/1.0.0/loader-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.localbroadcastmanager:localbroadcastmanager",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/localbroadcastmanager/localbroadcastmanager/1.0.0/localbroadcastmanager-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.print:print",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/print/print/1.0.0/print-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.profileinstaller:profileinstaller",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/profileinstaller/profileinstaller/1.4.0/profileinstaller-1.4.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.recyclerview:recyclerview",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/recyclerview/recyclerview/1.1.0/recyclerview-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.resourceinspection:resourceinspection-annotation",
+      "version": "1.0.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/resourceinspection/resourceinspection-annotation/1.0.1/resourceinspection-annotation-1.0.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.savedstate:savedstate-android",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-android/1.4.0/savedstate-android-1.4.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.savedstate:savedstate-ktx",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate-ktx/1.4.0/savedstate-ktx-1.4.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.savedstate:savedstate",
+      "version": "1.4.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/savedstate/savedstate/1.4.0/savedstate-1.4.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.startup:startup-runtime",
+      "version": "1.1.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/startup/startup-runtime/1.1.1/startup-runtime-1.1.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.tracing:tracing",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/tracing/tracing/1.0.0/tracing-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.transition:transition",
+      "version": "1.5.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/transition/transition/1.5.0/transition-1.5.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.vectordrawable:vectordrawable-animated",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable-animated/1.1.0/vectordrawable-animated-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.vectordrawable:vectordrawable",
+      "version": "1.1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/vectordrawable/vectordrawable/1.1.0/vectordrawable-1.1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.versionedparcelable:versionedparcelable",
+      "version": "1.1.1",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/versionedparcelable/versionedparcelable/1.1.1/versionedparcelable-1.1.1-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.viewpager:viewpager",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.viewpager2:viewpager2",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/viewpager2/viewpager2/1.0.0/viewpager2-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "androidx.webkit:webkit",
+      "version": "1.14.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://dl.google.com/dl/android/maven2/androidx/webkit/webkit/1.14.0/webkit-1.14.0-sources.jar",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.fasterxml.jackson:jackson-bom",
+      "version": "2.15.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-bom/2.15.3/jackson-bom-2.15.3-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.fasterxml.jackson.core:jackson-annotations",
+      "version": "2.15.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.15.3/jackson-annotations-2.15.3-sources.jar",
+      "texts": [
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.fasterxml.jackson.core:jackson-core",
+      "version": "2.15.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.15.3/jackson-core-2.15.3-sources.jar",
+      "texts": [
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/0a0042db627fe915c6a1d9ef74927af5081446063e8888494be6718d692dd2b8.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.15.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.15.3/jackson-databind-2.15.3-sources.jar",
+      "texts": [
+        "licenses/texts/50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a.txt",
+        "licenses/texts/612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.fasterxml.jackson.datatype:jackson-datatype-json-org",
+      "version": "2.15.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.15.3/jackson-datatype-json-org-2.15.3-sources.jar",
+      "texts": [
+        "licenses/texts/713eb53860bd112655daa3c7fec7fc30a840541972a7d0b2d525d8391e00eb38.txt",
+        "licenses/texts/7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed.txt"
+      ]
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.google.android.material:material",
+      "version": "1.12.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/google/android/material/material/1.12.0/material-1.12.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.google.errorprone:error_prone_annotations",
+      "version": "2.15.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.15.0/error_prone_annotations-2.15.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "com.google.guava:listenablefuture",
+      "version": "1.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/com/google/guava/listenablefuture/1.0/listenablefuture-1.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains:annotations",
+      "version": "23.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/23.0.0/annotations-23.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlin:kotlin-bom",
+      "version": "1.8.22",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-bom/1.8.22/kotlin-bom-1.8.22-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlin:kotlin-stdlib",
+      "version": "2.2.10",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.10/kotlin-stdlib-2.2.10-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-android",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-android/1.9.0/kotlinx-coroutines-android-1.9.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-bom",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-bom/1.9.0/kotlinx-coroutines-bom-1.9.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.9.0/kotlinx-coroutines-core-jvm-1.9.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-coroutines-core",
+      "version": "1.9.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core/1.9.0/kotlinx-coroutines-core-1.9.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-bom",
+      "version": "1.7.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-bom/1.7.3/kotlinx-serialization-bom-1.7.3-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm",
+      "version": "1.7.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.7.3/kotlinx-serialization-core-jvm-1.7.3-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jetbrains.kotlinx:kotlinx-serialization-core",
+      "version": "1.7.3",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core/1.7.3/kotlinx-serialization-core-1.7.3-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "Maven (Android runtime)",
+      "name": "org.jspecify:jspecify",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "authors": [],
+      "repository": "",
+      "source": "https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0-sources.jar",
+      "texts": []
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@tauri-apps/cli-win32-x64-msvc",
+      "version": "2.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "git+https://github.com/tauri-apps/tauri.git",
+      "source": "https://registry.npmjs.org/@tauri-apps/cli-win32-x64-msvc/-/cli-win32-x64-msvc-2.13.0.tgz",
+      "texts": []
+    },
+    {
+      "ecosystem": "npm",
+      "name": "@tauri-apps/cli",
+      "version": "2.13.0",
+      "license": "Apache-2.0 OR MIT",
+      "authors": [],
+      "repository": "git+https://github.com/tauri-apps/tauri.git",
+      "source": "https://registry.npmjs.org/@tauri-apps/cli/-/cli-2.13.0.tgz",
+      "texts": [
+        "licenses/texts/bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec.txt",
+        "licenses/texts/9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d.txt"
+      ]
+    }
+  ]
+}

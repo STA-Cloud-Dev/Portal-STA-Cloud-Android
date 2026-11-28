@@ -1,0 +1,64 @@
+# Private signing material and local toolchains
+.private-signing/
+.tools/
+.xwin-cache/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.dpapi
+
+# Private keys, certificate bundles and signing passwords (any directory)
+*.key
+*.key.*
+*.private
+*.p12
+*.pfx
+*.pem
+*.pk8
+*.pkcs12
+*.mobileprovision
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+key.properties
+keystore.properties
+signing.properties
+secrets.properties
+credentials.json
+credentials.*.json
+service-account*.json
+secrets/
+.secrets/
+
+# Local Android/Gradle configuration may contain credentials or machine paths
+gradle.properties
+!gradle.properties.example
+!/src-tauri/gen/android/gradle.properties
+.gradle-user-home/
+
+# Build outputs and dependencies
+node_modules/
+output/
+dist/
+target/
+coverage/
+.gradle/
+.kotlin/
+local.properties
+*.log
+
+# Generated Android build metadata (native source stays tracked)
+**/gen/android/.tauri/
+**/gen/android/app/tauri.properties
+**/gen/android/tauri.settings.gradle
+**/gen/android/app/tauri.build.gradle.kts
+**/gen/android/app/src/main/jniLibs/
+**/gen/android/build/
+**/gen/android/app/build/
+**/gen/android/buildSrc/build/
+**/gen/android/.idea/
+**/gen/android/app/src/main/java/**/generated/
+**/gen/schemas/

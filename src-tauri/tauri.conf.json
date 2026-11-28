@@ -1,0 +1,32 @@
+{
+    "$schema":  "https://schema.tauri.app/config/2",
+    "productName":  "Portal STA Cloud",
+    "version":  "0.0.1",
+    "identifier":  "vn.stacloud.portal",
+    "build":  {
+                  "beforeBuildCommand":  "npm run build",
+                  "frontendDist":  "../web"
+              },
+    "app":  {
+                "windows":  [
+
+                            ],
+                "withGlobalTauri":  false,
+                "security":  {
+                                 "capabilities":  [
+
+                                                  ],
+                                 "csp":  "default-src \u0027none\u0027; style-src \u0027self\u0027; base-uri \u0027none\u0027; frame-ancestors \u0027none\u0027"
+                             }
+            },
+    "bundle":  {
+                   "active":  true,
+                   "icon":  [
+                                "icons/icon.png"
+                            ],
+                   "android":  {
+                                   "minSdkVersion":  26,
+                                   "versionCode":  1
+                               }
+               }
+}
